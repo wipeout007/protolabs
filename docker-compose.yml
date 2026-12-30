@@ -1,0 +1,7 @@
+services:
+  box-packing:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      BOXPACK_LOG_LEVEL: INFO
